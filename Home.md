@@ -1,7 +1,7 @@
 # <div align="center">How to Publish Your Free Blog on WordPress.com</div>
 <div align="center"
 
-Step by step guide on how to create and publish a free blog on [Wordpress](wordpress.com)
+Step by step guide on how to create and publish a free blog on [WordPress](wordpress.com)
 </div>
 
 ## Table of Content
@@ -16,17 +16,19 @@ Step by step guide on how to create and publish a free blog on [Wordpress](wordp
 
 ## Create an Account
 
-1. Open [Wordpress](wordpress.com) on a web browser 
-2. Click on Start Your Website
-3. Enter Email < choose username < set password < Click on create your account.
+1. Open [Wordpress](wordpress.com) on a web browser. 
+2. Click on **#+UStart Your Website**.
+3. Enter Email < Choose your username < Set password < Click on **Create Your Account**.
 
 ![Sign Up](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/A1.JPG)
 
-4. Choose domain name. Click on the free option.
+4. Choose a domain name. Click on the **Free** option.
 
 ![Domain Name](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/A2.JPG)
 
-5. Click on "Start with a free site".
-6. Name your site.
-7. Site title < Save settings
-8. Verify email: Go to given email address < open mail from wordpress < Click here to confirm now. If email is not visible in inbox check spam or visit site and click to resend email.
+5. Click on **Start with a free site**.
+6. My Home < Name your site < Site title < Click on **Save Settings**.
+
+![Title](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/B1.JPG)
+
+7. Verify email < Log into your email < Open mail from WordPress < Tap on **Click here to confirm now**. If email is not visible in inbox check spam or visit site and click to resend email.
