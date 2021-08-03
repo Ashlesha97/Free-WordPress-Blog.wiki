@@ -5,7 +5,7 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 </div>
 
 ## Table of Content
-* [Create an Account](Create-an-Account)
+* [Create an Account](#Create-an-Account)
 * [Add New Page](Add-New-Page)
 * [Customize Menus](Customize-Menus)
 * [Home Page Setup](Home-Page-Setup)
@@ -17,7 +17,7 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 ## Create an Account
 
 1. Open [Wordpress](wordpress.com) on a web browser. 
-2. Click on **#+UStart Your Website**.
+2. Click on **Start Your Website**.
 3. Enter Email < Choose your username < Set password < Click on **Create Your Account**.
 
 ![Sign Up](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/A1.JPG)
@@ -31,4 +31,5 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 
 ![Title](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/B1.JPG)
 
-7. Verify email < Log into your email < Open mail from WordPress < Tap on **Click here to confirm now**. If email is not visible in inbox check spam or visit site and click to resend email.
+7. Verify your email < Log into your email < Open mail from WordPress < Tap on **Click here to confirm now**. 
+* * If email is not visible in your inbox, check spam or visit the site and click on **Resend The Email**.
