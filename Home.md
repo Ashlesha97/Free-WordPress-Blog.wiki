@@ -33,3 +33,5 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 
 7. Verify your email < Log into your email < Open mail from WordPress < Tap on **Click here to confirm now**. 
 * * If email is not visible in your inbox, check spam or visit the site and click on **Resend The Email**.
+
+![email](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/B2.JPG)
