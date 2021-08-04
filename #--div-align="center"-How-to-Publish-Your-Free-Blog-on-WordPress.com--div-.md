@@ -1,4 +1,4 @@
-# <div align="center">How to Publish Your Free Blog on WordPress.com</div>
+
 <div align="center"
 
 Step by step guide on how to create and publish a free blog on [WordPress](wordpress.com)
