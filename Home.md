@@ -6,8 +6,11 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 
 ## Table of Content
 * [Create an Account](#Create-an-Account)
-* [Add New Page](Add-New-Page)
-* [Customize Menus](Customize-Menus)
+* [Add New Page](#Add-New-Page)
+* [Customize Menus](#Customize-Menus)
+* * [Primary Menu](#Primary-Menu)
+* * [Social Link Menu](#Social-Link-Menu)
+* * [Footer Widget](#Footer-Widgets)
 * [Home Page Setup](Home-Page-Setup)
 * [New Post](New-Post)
 * [Change Theme](Change-Theme)
@@ -35,3 +38,33 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 * * If email is not visible in your inbox, check spam or visit the site and click on **Resend The Email**.
 
 ![email](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/B2.JPG)
+
+## Add New Page
+
+**My Site < Pages < Add New Page < Select the Type of Page < Choose Predefined Layout < Publish.**
+
+![page](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/C.JPG)
+
+## Customize Menu
+
+### Primary Menu:
+1. **My Site < Appearance < Customize < Menus < Primary**
+
+![Menu](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/D.JPG)
+
+2. Click on **Add Items**
+3. **Choose pages** to be added at the top in the website < Check **Primary** < **Save Changes**.
+
+![add page](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/D4.JPG)
+
+### Social Link Menu:
+**My Site < Appearance < Menus < Create New Menu < Social Link Menu < Add Items < Custom Link < Add Link and Text < Save Changes**.
+
+![social](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/K.JPG)
+
+### Footer Widgets:
+**My Site < Appearance < Widgets < Footer < Add Items < Save Changes**.
+
+![Widgets](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/D6.JPG)
+
+## Home Page Setup:
