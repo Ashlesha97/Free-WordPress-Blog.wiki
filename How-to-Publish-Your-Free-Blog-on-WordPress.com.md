@@ -1,5 +1,5 @@
 
-Step by step guide on how to create and publish a free blog on [WordPress](wordpress.com)
+Step by step guide on how to create and publish a free blog on [WordPress](https://wordpress.com/)
 
 
 ## Table of Content
