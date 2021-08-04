@@ -1,8 +1,6 @@
 
-<div align="center"
-
 Step by step guide on how to create and publish a free blog on [WordPress](wordpress.com)
-</div>
+
 
 ## Table of Content
 * [Create an Account](#Create-an-Account)
