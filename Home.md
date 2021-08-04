@@ -13,10 +13,10 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 * * [Footer Widget](#Footer-Widgets)
 * [Home Page Setup](#Home-Page-Setup)
 * [Edit Page](#Edit-Page)
-* [New Post](New-Post)
-* [Change Theme](Change-Theme)
-* [Insert Dropdown Menu](Insert-Dropdown-Menu)
-* [Launch Site](Launch-Site)
+* [New Post](#New-Post)
+* [Change Theme](#Change-Theme)
+* [Insert Dropdown Menu](#Insert-Dropdown-Menu)
+* [Launch Site](#Launch-Site)
 
 ## Create an Account
 
@@ -49,11 +49,11 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 ## Customize Menu
 
 ### Primary Menu:
-1. **My Site < Appearance < Customize < Menus < Primary**
+1. **My Site < Appearance < Customize < Menus < Primary**.
 
 ![Menu](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/D.JPG)
 
-2. Click on **Add Items**
+2. Click on **Add Items**.
 3. **Choose pages** to be added at the top in the website < Check **Primary** < **Save Changes**.
 
 ![add page](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/D4.JPG)
@@ -69,33 +69,50 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 ![Widgets](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/D6.JPG)
 
 ## Home Page Setup
-**My site < Appearance < Customize < Home Page Setting < Check Static Page < Choose the page you want to use as Homepage < Save Changes**
+**My site < Appearance < Customize < Home Page Setting < Check Static Page < Choose the page you want to use as Homepage < Save Changes**.
 
 ## Edit Page
-1. **My Home < Pages < All Pages < Select page you want to Edit < Select Block**
+1. **My Home < Pages < All Pages < Select page you want to Edit < Select Block**.
 
-2. To change an Image: **Select Replace < Upload < Choose image from your collection < Update** 
-* * To set focal of an image, scroll down in **Block** and adjust the picture < Update
+2. To change an Image: **Select Replace < Upload < Choose image from your collection < Update** .
+* * To set focal of an image, scroll down in **Block** and adjust the picture < Update.
 
 ![image](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/F1.JPG)
 
-3. To edit text: **Click on the text < Rewrite it < Update**
+3. To edit text: **Click on the text < Rewrite it < Update**.
 
 ## New Post
-**My Site < Posts < Add New Post < Choose Title < Click on Add (+) < Choose any option you want to insert**
+**My Site < Posts < Add New Post < Choose Title < Click on Add (+) < Choose any option you want to insert**.
 
 ![Post](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G.JPG)
 
-1. Insert Table: **Click on Add (+) < Search Table < Create Table < Publish**
+1. Insert Table: **Click on Add (+) < Search Table < Create Table < Publish**.
 
 ![table](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G1.JPG)
 
-2. Insert Column: **Click on Add (+) < Search Column < Choose the type of column < Publish**
+2. Insert Column: **Click on Add (+) < Search Column < Choose the type of column < Publish**.
 
 ![Column](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G3.JPG)
 
-3. Insert Video from YouTube: Click on Add (+) < Video < Insert from URL < Copy video URL from Youtube and Paste < Click on Add < Publish
+3. Insert Video from YouTube: **Click on Add (+) < Video < Insert from URL < Copy video URL from Youtube and Paste < Click on Add < Publish**.
 
 ![Video](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G4.JPG)
 
+## Change Theme
+**My site < Appearance < Themes < Choose from predesigned themes /Create your own theme by clicking on Customize < Activate Free**.
 
+## Insert Dropdown Menu
+**My site < Appearance < Customize < Menu < Primary < Add Item < Choose the Post < Arrange the Pages < Slightly drag to right < Save Changes**.
+
+![Dropdown menu](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G3.JPG)
+
+## Launch Site
+**My Site < My Home < Launch your site to the world < Launch Site**.
+
+![Launch](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/J.JPG)
+
+
+<div align="center"
+
+Check out [How to Create Paid Blog on WordPress](How-to-Create-Paid-Blog-on-WordPress)
+</div>
