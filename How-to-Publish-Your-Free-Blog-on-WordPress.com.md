@@ -102,7 +102,7 @@ Step by step guide on how to create and publish a free blog on [WordPress](https
 ## Insert Dropdown Menu
 **My site < Appearance < Customize < Menu < Primary < Add Item < Choose the Post < Arrange the Pages < Slightly drag to right < Save Changes**.
 
-![Dropdown menu](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G3.JPG)
+![Dropdown menu](https://github.com/Ashlesha97/Free-WordPress-Blog/blob/main/X.JPG)
 
 ## Launch Site
 **My Site < My Home < Launch your site to the world < Launch Site**.
