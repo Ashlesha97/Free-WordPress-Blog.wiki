@@ -18,7 +18,7 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 
 ## Create an Account
 
-1. Open [Wordpress](wordpress.com) on a web browser. 
+1. Open [Wordpress](https://wordpress.com/) on a web browser. 
 2. Click on **Start Your Website**.
 3. Enter Email < Choose your username < Set password < Click on **Create Your Account**.
 
