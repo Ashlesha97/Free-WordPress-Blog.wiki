@@ -44,7 +44,7 @@ Step by step guide on how to create and publish a free blog on [WordPress](https
 
 ![page](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/C.JPG)
 
-## Customize Menu
+## Customize Menus
 
 ### Primary Menu:
 1. **My Site < Appearance < Customize < Menus < Primary**.
