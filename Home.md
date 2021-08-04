@@ -11,7 +11,8 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 * * [Primary Menu](#Primary-Menu)
 * * [Social Link Menu](#Social-Link-Menu)
 * * [Footer Widget](#Footer-Widgets)
-* [Home Page Setup](Home-Page-Setup)
+* [Home Page Setup](#Home-Page-Setup)
+* [Edit Page](#Edit-Page)
 * [New Post](New-Post)
 * [Change Theme](Change-Theme)
 * [Insert Dropdown Menu](Insert-Dropdown-Menu)
@@ -67,4 +68,34 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 
 ![Widgets](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/D6.JPG)
 
-## Home Page Setup:
+## Home Page Setup
+**My site < Appearance < Customize < Home Page Setting < Check Static Page < Choose the page you want to use as Homepage < Save Changes**
+
+## Edit Page
+1. **My Home < Pages < All Pages < Select page you want to Edit < Select Block**
+
+2. To change an Image: **Select Replace < Upload < Choose image from your collection < Update** 
+* * To set focal of an image, scroll down in **Block** and adjust the picture < Update
+
+![image](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/F1.JPG)
+
+3. To edit text: **Click on the text < Rewrite it < Update**
+
+## New Post
+**My Site < Posts < Add New Post < Choose Title < Click on Add (+) < Choose any option you want to insert**
+
+![Post](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G.JPG)
+
+1. Insert Table: **Click on Add (+) < Search Table < Create Table < Publish**
+
+![table](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G1.JPG)
+
+2. Insert Column: **Click on Add (+) < Search Column < Choose the type of column < Publish**
+
+![Column](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G3.JPG)
+
+3. Insert Video from YouTube: Click on Add (+) < Video < Insert from URL < Copy video URL from Youtube and Paste < Click on Add < Publish
+
+![Video](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/G4.JPG)
+
+
