@@ -111,8 +111,11 @@ Step by step guide on how to create and publish a free blog on [WordPress](wordp
 
 ![Launch](https://github.com/Ashlesha97/Create-and-Publish-Free-Blog-on-Wordpress/blob/main/J.JPG)
 
+***
 
-<div align="center"
+### For Queries [Contact here](mailto:ashleshaw.97@gmail.com)
 
-Check out [How to Create Paid Blog on WordPress](How-to-Create-Paid-Blog-on-WordPress)
-</div>
+***
+
+### Check out [How to Create Paid Blog on WordPress](How-to-Create-Paid-Blog-on-WordPress)
+
